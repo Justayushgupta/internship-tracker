@@ -44,7 +44,13 @@
       "location": "London, United Kingdom"
     }
   },
-  "Robinhood": {},
+  "Robinhood": {
+    "8417735": {
+      "title": "Software Engineering Intern, iOS (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+      "location": "Menlo Park, CA"
+    }
+  },
   "Notion": {},
   "Netflix": {},
   "Cohere": {},
@@ -76,7 +82,13 @@
   },
   "Deel": {},
   "Google": {},
-  "Microsoft": {},
+  "Microsoft": {
+    "https://jobs.careers.microsoft.com/careers/job/1970393557113289?q=intern&lc=India": {
+      "title": "Research Intern - AI-Assisted Hardware Design and SecurityUnited States, Washington, RedmondPosted an hour ago",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557113289?q=intern&lc=India",
+      "location": ""
+    }
+  },
   "Amazon": {},
   "Adobe": {
     "https://careers.adobe.com/us/en/job/R173001/2027-Intern-Security-Engineer": {
@@ -87,16 +99,6 @@
     "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173001EXTERNALENUS": {
       "title": "Apply Now2027 Intern - Security Engineer",
       "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173001EXTERNALENUS",
-      "location": ""
-    },
-    "https://careers.adobe.com/us/en/job/R171666/2027-Intern-Software-Engineer": {
-      "title": "2027 Intern - Software Engineer",
-      "url": "https://careers.adobe.com/us/en/job/R171666/2027-Intern-Software-Engineer",
-      "location": ""
-    },
-    "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR171666EXTERNALENUS": {
-      "title": "Apply Now2027 Intern - Software Engineer",
-      "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR171666EXTERNALENUS",
       "location": ""
     }
   },
@@ -314,25 +316,19 @@
   "CDAC": {},
   "BARC": {},
   "CSIR": {},
-  "SAP": {
-    "https://jobs.sap.com/en/jobs/744000164384199/sap-labs-ixp-intern-junior-developer/": {
-      "title": "SAP Labs iXp Intern - Junior Developer",
-      "url": "https://jobs.sap.com/en/jobs/744000164384199/sap-labs-ixp-intern-junior-developer/",
+  "SAP": {},
+  "Siemens": {},
+  "Philips": {
+    "https://www.careers.philips.com/global/en/job/592419/AI-Engineer-Intern": {
+      "title": "AI Engineer Intern",
+      "url": "https://www.careers.philips.com/global/en/job/592419/AI-Engineer-Intern",
       "location": ""
     }
   },
-  "Siemens": {},
-  "Philips": {},
   "Schneider Electric": {},
   "Honeywell": {},
   "GE": {},
-  "3M": {
-    "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india": {
-      "title": "Internship - 2027 Undergraduate Process Engineer Intern",
-      "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india",
-      "location": ""
-    }
-  },
+  "3M": {},
   "Micron Technology": {},
   "Western Digital": {},
   "Synopsys": {},
