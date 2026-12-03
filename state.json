@@ -82,23 +82,17 @@
   },
   "Deel": {},
   "Google": {},
-  "Microsoft": {
-    "https://jobs.careers.microsoft.com/careers/job/1970393557113289?q=intern&lc=India": {
-      "title": "Research Intern - AI-Assisted Hardware Design and SecurityUnited States, Washington, RedmondPosted an hour ago",
-      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557113289?q=intern&lc=India",
-      "location": ""
-    }
-  },
+  "Microsoft": {},
   "Amazon": {},
   "Adobe": {
-    "https://careers.adobe.com/us/en/job/R173001/2027-Intern-Security-Engineer": {
-      "title": "2027 Intern - Security Engineer",
-      "url": "https://careers.adobe.com/us/en/job/R173001/2027-Intern-Security-Engineer",
+    "https://careers.adobe.com/us/en/job/R171666/2027-Intern-Software-Engineer": {
+      "title": "2027 Intern - Software Engineer",
+      "url": "https://careers.adobe.com/us/en/job/R171666/2027-Intern-Software-Engineer",
       "location": ""
     },
-    "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173001EXTERNALENUS": {
-      "title": "Apply Now2027 Intern - Security Engineer",
-      "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173001EXTERNALENUS",
+    "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR171666EXTERNALENUS": {
+      "title": "Apply Now2027 Intern - Software Engineer",
+      "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR171666EXTERNALENUS",
       "location": ""
     }
   },
@@ -108,6 +102,11 @@
   "IBM": {},
   "Uber": {},
   "Atlassian": {
+    "https://www.atlassian.com/company/careers/details/27403": {
+      "title": "Financial Data Analyst Intern, 2027 Summer U.S.",
+      "url": "https://www.atlassian.com/company/careers/details/27403",
+      "location": ""
+    },
     "https://www.atlassian.com/company/careers/details/27435": {
       "title": "AI Buyer Journey Marketing Intern (GDC AI Lab), 2027 Summer U.S.",
       "url": "https://www.atlassian.com/company/careers/details/27435",
@@ -319,9 +318,9 @@
   "SAP": {},
   "Siemens": {},
   "Philips": {
-    "https://www.careers.philips.com/global/en/job/592419/AI-Engineer-Intern": {
-      "title": "AI Engineer Intern",
-      "url": "https://www.careers.philips.com/global/en/job/592419/AI-Engineer-Intern",
+    "https://www.careers.philips.com/global/en/job/594338/Engineering-Intern-Software-Engineering": {
+      "title": "Engineering Intern – Software Engineering",
+      "url": "https://www.careers.philips.com/global/en/job/594338/Engineering-Intern-Software-Engineering",
       "location": ""
     }
   },
