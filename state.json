@@ -83,7 +83,13 @@
   "Deel": {},
   "Google": {},
   "Microsoft": {},
-  "Amazon": {},
+  "Amazon": {
+    "https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern": {
+      "title": "Software Engineering Intern",
+      "url": "https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern",
+      "location": ""
+    }
+  },
   "Adobe": {
     "https://careers.adobe.com/us/en/job/R171666/2027-Intern-Software-Engineer": {
       "title": "2027 Intern - Software Engineer",
@@ -152,14 +158,14 @@
     }
   },
   "ServiceNow": {
-    "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/": {
-      "title": "AI Security Engineer Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/",
-      "location": ""
-    },
     "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/": {
       "title": "Assoc Security Engineering & Automation Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/",
+      "location": ""
+    },
+    "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/": {
+      "title": "AI Security Engineer Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/",
       "location": ""
     },
     "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/": {
@@ -177,14 +183,14 @@
       "url": "https://careers.servicenow.com/jobs/jbr0002613/associate-accessibility-engineer-intern/",
       "location": ""
     },
-    "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/": {
-      "title": "Assoc Information Security Engineer Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/",
-      "location": ""
-    },
     "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/": {
       "title": "Security Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/",
+      "location": ""
+    },
+    "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/": {
+      "title": "Assoc Information Security Engineer Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/",
       "location": ""
     },
     "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/": {
@@ -321,13 +327,7 @@
   "Schneider Electric": {},
   "Honeywell": {},
   "GE": {},
-  "3M": {
-    "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india": {
-      "title": "Internship - 2027 Undergraduate Process Engineer Intern",
-      "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india",
-      "location": ""
-    }
-  },
+  "3M": {},
   "Micron Technology": {},
   "Western Digital": {},
   "Synopsys": {},
