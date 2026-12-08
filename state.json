@@ -164,14 +164,14 @@
     }
   },
   "ServiceNow": {
-    "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/": {
-      "title": "Assoc Security Engineering & Automation Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/",
-      "location": ""
-    },
     "https://careers.servicenow.com/jobs/jbr0002613/associate-accessibility-engineer-intern/": {
       "title": "Associate Accessibility Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0002613/associate-accessibility-engineer-intern/",
+      "location": ""
+    },
+    "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/": {
+      "title": "Assoc Security Engineering & Automation Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/",
       "location": ""
     },
     "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/": {
@@ -184,19 +184,14 @@
       "url": "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/",
       "location": ""
     },
-    "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/": {
-      "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/",
-      "location": ""
-    },
-    "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/": {
-      "title": "AI Identity Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/",
-      "location": ""
-    },
     "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/": {
       "title": "Assoc Information Security Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/",
+      "location": ""
+    },
+    "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/": {
+      "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/",
       "location": ""
     },
     "https://careers.servicenow.com/jobs/jbr0003033/assoc-detection-engineering-intern/": {
@@ -207,6 +202,11 @@
     "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/": {
       "title": "Security Software Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/",
+      "location": ""
+    },
+    "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/": {
+      "title": "AI Identity Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/",
       "location": ""
     }
   },
@@ -333,7 +333,13 @@
   "Schneider Electric": {},
   "Honeywell": {},
   "GE": {},
-  "3M": {},
+  "3M": {
+    "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india": {
+      "title": "Internship - 2027 Undergraduate Process Engineer Intern",
+      "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india",
+      "location": ""
+    }
+  },
   "Micron Technology": {},
   "Western Digital": {},
   "Synopsys": {},
