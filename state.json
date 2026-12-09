@@ -54,7 +54,23 @@
   "Notion": {},
   "Netflix": {},
   "Cohere": {},
-  "NVIDIA": {},
+  "NVIDIA": {
+    "/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031027": {
+      "title": "Mixed Signal Design Engineer (RDSS Intern)",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031027",
+      "location": "2 Locations"
+    },
+    "/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026": {
+      "title": "ASIC Intern - AI Design Agents, 2027",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026",
+      "location": "China, Shanghai"
+    },
+    "/job/China-Shanghai/Arch-Intern--AI-Video-Enhancement---2027_JR2031025": {
+      "title": "Arch Intern, AI Video Enhancement - 2027",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/job/China-Shanghai/Arch-Intern--AI-Video-Enhancement---2027_JR2031025",
+      "location": "China, Shanghai"
+    }
+  },
   "Qualcomm": {},
   "Linear": {},
   "Vercel": {},
@@ -82,7 +98,13 @@
   },
   "Deel": {},
   "Google": {},
-  "Microsoft": {},
+  "Microsoft": {
+    "https://jobs.careers.microsoft.com/careers/job/1970393557132052?q=intern&lc=India": {
+      "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server PlatformsUnited States, Washington, RedmondPosted 43 minutes ago",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557132052?q=intern&lc=India",
+      "location": ""
+    }
+  },
   "Amazon": {
     "https://www.amazon.jobs/en-us/jobs/job/10622151": {
       "title": "Software Engineering Intern",
