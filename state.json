@@ -189,11 +189,6 @@
       "url": "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/",
       "location": ""
     },
-    "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/": {
-      "title": "Security Engineer Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/",
-      "location": ""
-    },
     "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/": {
       "title": "Assoc Information Security Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/",
@@ -204,9 +199,9 @@
       "url": "https://careers.servicenow.com/jobs/jbr0003033/assoc-detection-engineering-intern/",
       "location": ""
     },
-    "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/": {
-      "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/",
+    "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/": {
+      "title": "Security Engineer Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/",
       "location": ""
     },
     "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/": {
@@ -217,6 +212,11 @@
     "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/": {
       "title": "AI Identity Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/",
+      "location": ""
+    },
+    "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/": {
+      "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/",
       "location": ""
     }
   },
@@ -343,13 +343,7 @@
   "Schneider Electric": {},
   "Honeywell": {},
   "GE": {},
-  "3M": {
-    "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india": {
-      "title": "Internship - 2027 Undergraduate Process Engineer Intern",
-      "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india",
-      "location": ""
-    }
-  },
+  "3M": {},
   "Micron Technology": {},
   "Western Digital": {},
   "Synopsys": {},
@@ -368,11 +362,6 @@
       "title": "2027 - Software Engineering Intern, AMER",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
       "location": "Austin; New York City; San Francisco"
-    },
-    "8258279": {
-      "title": "2027 - Software Engineer Intern, Dublin - 6 Month Internship",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8258279",
-      "location": "Dublin"
     },
     "8267099": {
       "title": "2027 - Summer Software Engineer Intern, Dublin",
