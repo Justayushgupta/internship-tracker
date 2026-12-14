@@ -55,20 +55,10 @@
   "Netflix": {},
   "Cohere": {},
   "NVIDIA": {
-    "/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031027": {
-      "title": "Mixed Signal Design Engineer (RDSS Intern)",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031027",
-      "location": "2 Locations"
-    },
-    "/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026": {
-      "title": "ASIC Intern - AI Design Agents, 2027",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026",
-      "location": "China, Shanghai"
-    },
-    "/job/China-Shanghai/Arch-Intern--AI-Video-Enhancement---2027_JR2031025": {
-      "title": "Arch Intern, AI Video Enhancement - 2027",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/job/China-Shanghai/Arch-Intern--AI-Video-Enhancement---2027_JR2031025",
-      "location": "China, Shanghai"
+    "/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058": {
+      "title": "AI Operations Technical Program Management Intern - Summer 2027",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058",
+      "location": "US, CA, Santa Clara"
     }
   },
   "Qualcomm": {},
@@ -199,6 +189,11 @@
       "url": "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/",
       "location": ""
     },
+    "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/": {
+      "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/",
+      "location": ""
+    },
     "https://careers.servicenow.com/jobs/jbr0003033/assoc-detection-engineering-intern/": {
       "title": "Assoc Detection Engineering Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0003033/assoc-detection-engineering-intern/",
@@ -212,11 +207,6 @@
     "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/": {
       "title": "AI Identity Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/",
-      "location": ""
-    },
-    "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/": {
-      "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/",
       "location": ""
     }
   },
