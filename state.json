@@ -45,6 +45,11 @@
     }
   },
   "Robinhood": {
+    "8142961": {
+      "title": "Software Engineering Intern, Android (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
+      "location": "Menlo Park, CA; New York, NY"
+    },
     "8417735": {
       "title": "Software Engineering Intern, iOS (Summer 2027)",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
@@ -179,19 +184,14 @@
       "url": "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/",
       "location": ""
     },
-    "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/": {
-      "title": "Assoc Information Security Engineer Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/",
-      "location": ""
-    },
     "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/": {
       "title": "Security Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/",
       "location": ""
     },
-    "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/": {
-      "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/",
+    "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/": {
+      "title": "Assoc Information Security Engineer Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/",
       "location": ""
     },
     "https://careers.servicenow.com/jobs/jbr0003033/assoc-detection-engineering-intern/": {
@@ -207,6 +207,11 @@
     "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/": {
       "title": "AI Identity Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/",
+      "location": ""
+    },
+    "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/": {
+      "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/",
       "location": ""
     }
   },
@@ -258,13 +263,7 @@
   "Uniphore": {},
   "Sprinklr": {},
   "Gupshup": {},
-  "Exotel": {
-    "https://exotel.com/about-us/careers/#op-695617-sales-engineer-intern": {
-      "title": "Sales Engineer Intern",
-      "url": "https://exotel.com/about-us/careers/#op-695617-sales-engineer-intern",
-      "location": ""
-    }
-  },
+  "Exotel": {},
   "Locus": {},
   "Shiprocket": {},
   "Porter": {},
@@ -329,17 +328,17 @@
   "CSIR": {},
   "SAP": {},
   "Siemens": {},
-  "Philips": {},
-  "Schneider Electric": {},
-  "Honeywell": {},
-  "GE": {},
-  "3M": {
-    "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india": {
-      "title": "Internship - 2027 Undergraduate Process Engineer Intern",
-      "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india",
+  "Philips": {
+    "https://www.careers.philips.com/global/en/job/592420/AI-Engineer-Intern": {
+      "title": "AI Engineer Intern",
+      "url": "https://www.careers.philips.com/global/en/job/592420/AI-Engineer-Intern",
       "location": ""
     }
   },
+  "Schneider Electric": {},
+  "Honeywell": {},
+  "GE": {},
+  "3M": {},
   "Micron Technology": {},
   "Western Digital": {},
   "Synopsys": {},
