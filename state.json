@@ -94,13 +94,7 @@
   "Deel": {},
   "Google": {},
   "Microsoft": {},
-  "Amazon": {
-    "https://www.amazon.jobs/en-us/jobs/job/10622151": {
-      "title": "Software Engineering Intern",
-      "url": "https://www.amazon.jobs/en-us/jobs/job/10622151",
-      "location": ""
-    }
-  },
+  "Amazon": {},
   "Adobe": {
     "https://careers.adobe.com/us/en/job/R171666/2027-Intern-Software-Engineer": {
       "title": "2027 Intern - Software Engineer",
@@ -132,11 +126,6 @@
     "https://www.atlassian.com/company/careers/details/26843": {
       "title": "AI Demand Intelligence Intern, 2027 Summer U.S.",
       "url": "https://www.atlassian.com/company/careers/details/26843",
-      "location": ""
-    },
-    "https://www.atlassian.com/company/careers/details/26275": {
-      "title": "Software Engineer Intern, 2027 Canada",
-      "url": "https://www.atlassian.com/company/careers/details/26275",
       "location": ""
     },
     "https://www.atlassian.com/company/careers/details/26272": {
@@ -184,14 +173,14 @@
       "url": "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/",
       "location": ""
     },
-    "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/": {
-      "title": "Security Engineer Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/",
-      "location": ""
-    },
     "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/": {
       "title": "Assoc Information Security Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0003560/assoc-information-security-engineer-intern/",
+      "location": ""
+    },
+    "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/": {
+      "title": "Security Engineer Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/",
       "location": ""
     },
     "https://careers.servicenow.com/jobs/jbr0003033/assoc-detection-engineering-intern/": {
@@ -328,13 +317,7 @@
   "CSIR": {},
   "SAP": {},
   "Siemens": {},
-  "Philips": {
-    "https://www.careers.philips.com/global/en/job/592420/AI-Engineer-Intern": {
-      "title": "AI Engineer Intern",
-      "url": "https://www.careers.philips.com/global/en/job/592420/AI-Engineer-Intern",
-      "location": ""
-    }
-  },
+  "Philips": {},
   "Schneider Electric": {},
   "Honeywell": {},
   "GE": {},
