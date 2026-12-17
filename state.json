@@ -108,6 +108,11 @@
   "IBM": {},
   "Uber": {},
   "Atlassian": {
+    "https://www.atlassian.com/company/careers/details/26844": {
+      "title": "AI Demand Marketing Intern (GDC AI Lab), 2027 Summer U.S.",
+      "url": "https://www.atlassian.com/company/careers/details/26844",
+      "location": ""
+    },
     "https://www.atlassian.com/company/careers/details/27403": {
       "title": "Financial Data Analyst Intern, 2027 Summer U.S.",
       "url": "https://www.atlassian.com/company/careers/details/27403",
@@ -191,11 +196,6 @@
     "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/": {
       "title": "AI Identity Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/",
-      "location": ""
-    },
-    "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/": {
-      "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/",
       "location": ""
     }
   },
@@ -310,20 +310,20 @@
   "CDAC": {},
   "BARC": {},
   "CSIR": {},
-  "SAP": {
-    "https://jobs.sap.com/en/jobs/744000167507524/sap-ixp-intern-btp-ui-infrastructure-platforms-support/": {
-      "title": "SAP iXp Intern - BTP, UI & Infrastructure Platforms Support",
-      "url": "https://jobs.sap.com/en/jobs/744000167507524/sap-ixp-intern-btp-ui-infrastructure-platforms-support/",
-      "location": ""
-    }
-  },
+  "SAP": {},
   "Siemens": {},
   "Philips": {},
   "Schneider Electric": {},
   "Honeywell": {},
   "GE": {},
   "3M": {},
-  "Micron Technology": {},
+  "Micron Technology": {
+    "https://micron.eightfold.ai/careers/job/43754131": {
+      "title": "DRAM Layout engineer (Intern)Tlaquepaque, Jalisco, MexicoPosted 3 days ago",
+      "url": "https://micron.eightfold.ai/careers/job/43754131",
+      "location": ""
+    }
+  },
   "Western Digital": {},
   "Synopsys": {},
   "Cadence Design Systems": {},
