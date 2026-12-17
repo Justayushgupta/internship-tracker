@@ -88,13 +88,7 @@
   },
   "Deel": {},
   "Google": {},
-  "Microsoft": {
-    "https://jobs.careers.microsoft.com/careers/job/1970393557138809?q=intern&lc=India": {
-      "title": "Research Intern - AI Agents, LLM Efficiency & GPU OptimizationUnited Kingdom, Cambridgeshire, CambridgePosted an hour ago",
-      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557138809?q=intern&lc=India",
-      "location": ""
-    }
-  },
+  "Microsoft": {},
   "Amazon": {},
   "Adobe": {
     "https://careers.adobe.com/us/en/job/R171666/2027-Intern-Software-Engineer": {
@@ -184,11 +178,6 @@
       "url": "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/",
       "location": ""
     },
-    "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/": {
-      "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/",
-      "location": ""
-    },
     "https://careers.servicenow.com/jobs/jbr0003033/assoc-detection-engineering-intern/": {
       "title": "Assoc Detection Engineering Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0003033/assoc-detection-engineering-intern/",
@@ -202,6 +191,11 @@
     "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/": {
       "title": "AI Identity Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/",
+      "location": ""
+    },
+    "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/": {
+      "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0002034/assoc-ai-engineering-cloud-security-automation-intern/",
       "location": ""
     }
   },
@@ -316,20 +310,20 @@
   "CDAC": {},
   "BARC": {},
   "CSIR": {},
-  "SAP": {},
+  "SAP": {
+    "https://jobs.sap.com/en/jobs/744000167507524/sap-ixp-intern-btp-ui-infrastructure-platforms-support/": {
+      "title": "SAP iXp Intern - BTP, UI & Infrastructure Platforms Support",
+      "url": "https://jobs.sap.com/en/jobs/744000167507524/sap-ixp-intern-btp-ui-infrastructure-platforms-support/",
+      "location": ""
+    }
+  },
   "Siemens": {},
   "Philips": {},
   "Schneider Electric": {},
   "Honeywell": {},
   "GE": {},
   "3M": {},
-  "Micron Technology": {
-    "https://micron.eightfold.ai/careers/job/43754131": {
-      "title": "DRAM Layout engineer (Intern)Tlaquepaque, Jalisco, MexicoPosted 3 days ago",
-      "url": "https://micron.eightfold.ai/careers/job/43754131",
-      "location": ""
-    }
-  },
+  "Micron Technology": {},
   "Western Digital": {},
   "Synopsys": {},
   "Cadence Design Systems": {},
@@ -342,11 +336,6 @@
       "title": "2027 - AI and People Transformation Intern, NYC",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
       "location": "New York City"
-    },
-    "8209134": {
-      "title": "2027 - Software Engineering Intern, AMER",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
-      "location": "Austin; New York City; San Francisco"
     },
     "8267099": {
       "title": "2027 - Summer Software Engineer Intern, Dublin",
