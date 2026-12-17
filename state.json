@@ -316,11 +316,22 @@
   "Schneider Electric": {},
   "Honeywell": {},
   "GE": {},
-  "3M": {},
+  "3M": {
+    "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india": {
+      "title": "Internship - 2027 Undergraduate Process Engineer Intern",
+      "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india",
+      "location": ""
+    }
+  },
   "Micron Technology": {
     "https://micron.eightfold.ai/careers/job/43754131": {
       "title": "DRAM Layout engineer (Intern)Tlaquepaque, Jalisco, MexicoPosted 4 days ago",
       "url": "https://micron.eightfold.ai/careers/job/43754131",
+      "location": ""
+    },
+    "https://micron.eightfold.ai/careers/job/44703904": {
+      "title": "DRAM Product Engineer Yield & Quality (Intern)Tlaquepaque, Jalisco, MexicoPosted 4 days ago",
+      "url": "https://micron.eightfold.ai/careers/job/44703904",
       "location": ""
     }
   },
