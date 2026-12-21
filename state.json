@@ -23,11 +23,6 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002",
       "location": "Aarhus, Denmark"
     },
-    "6866534002": {
-      "title": "Software Engineering Intern (2027 Start) - Amsterdam",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002",
-      "location": "Amsterdam, Netherlands"
-    },
     "7640764002": {
       "title": "Software Engineering Intern (2027 Start) - Belgrade",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002",
@@ -45,11 +40,6 @@
     }
   },
   "Robinhood": {
-    "8142961": {
-      "title": "Software Engineering Intern, Android (Summer 2027)",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
-      "location": "Menlo Park, CA; New York, NY"
-    },
     "8417735": {
       "title": "Software Engineering Intern, iOS (Summer 2027)",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
@@ -88,7 +78,23 @@
   },
   "Deel": {},
   "Google": {},
-  "Microsoft": {},
+  "Microsoft": {
+    "https://jobs.careers.microsoft.com/careers/job/1970393557138802?q=intern&lc=India": {
+      "title": "Applied Scientist Intern - AI Agent SafetyUnited Kingdom, Cambridgeshire, CambridgePosted 5 days ago",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557138802?q=intern&lc=India",
+      "location": ""
+    },
+    "https://jobs.careers.microsoft.com/careers/job/1970393557138809?q=intern&lc=India": {
+      "title": "Research Intern - AI Agents, LLM Efficiency & GPU OptimizationUnited Kingdom, Cambridgeshire, CambridgePosted 5 days ago",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557138809?q=intern&lc=India",
+      "location": ""
+    },
+    "https://jobs.careers.microsoft.com/careers/job/1970393557106762?q=intern&lc=India": {
+      "title": "Cambridge Research Intern - Distributed AI systems for agentic workflowsUnited Kingdom, Cambridgeshire, CambridgePosted 24 days ago",
+      "url": "https://jobs.careers.microsoft.com/careers/job/1970393557106762?q=intern&lc=India",
+      "location": ""
+    }
+  },
   "Amazon": {},
   "Adobe": {
     "https://careers.adobe.com/us/en/job/R171666/2027-Intern-Software-Engineer": {
@@ -99,6 +105,16 @@
     "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR171666EXTERNALENUS": {
       "title": "Apply Now2027 Intern - Software Engineer",
       "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR171666EXTERNALENUS",
+      "location": ""
+    },
+    "https://careers.adobe.com/us/en/job/R173616/2027-Intern-Design-Engineer": {
+      "title": "2027 Intern - Design Engineer",
+      "url": "https://careers.adobe.com/us/en/job/R173616/2027-Intern-Design-Engineer",
+      "location": ""
+    },
+    "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173616EXTERNALENUS": {
+      "title": "Apply Now2027 Intern - Design Engineer",
+      "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173616EXTERNALENUS",
       "location": ""
     }
   },
@@ -319,7 +335,7 @@
   "3M": {},
   "Micron Technology": {
     "https://micron.eightfold.ai/careers/job/43754131": {
-      "title": "DRAM Layout engineer (Intern)Tlaquepaque, Jalisco, MexicoPosted 7 days ago",
+      "title": "DRAM Layout engineer (Intern)Tlaquepaque, Jalisco, MexicoPosted 8 days ago",
       "url": "https://micron.eightfold.ai/careers/job/43754131",
       "location": ""
     }
