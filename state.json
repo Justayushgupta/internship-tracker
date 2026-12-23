@@ -158,6 +158,11 @@
     }
   },
   "ServiceNow": {
+    "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/": {
+      "title": "Assoc Security Engineering & Automation Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/",
+      "location": ""
+    },
     "https://careers.servicenow.com/jobs/jbr0002613/associate-accessibility-engineer-intern/": {
       "title": "Associate Accessibility Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0002613/associate-accessibility-engineer-intern/",
@@ -166,11 +171,6 @@
     "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/": {
       "title": "AI Security Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/",
-      "location": ""
-    },
-    "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/": {
-      "title": "Assoc Security Engineering & Automation Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/",
       "location": ""
     },
     "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/": {
@@ -315,19 +315,19 @@
   "CDAC": {},
   "BARC": {},
   "CSIR": {},
-  "SAP": {},
+  "SAP": {
+    "https://jobs.sap.com/en/jobs/744000168797789/sap-ixp-analytics-engineering-ixp-intern/": {
+      "title": "SAP iXp- Analytics Engineering iXp Intern",
+      "url": "https://jobs.sap.com/en/jobs/744000168797789/sap-ixp-analytics-engineering-ixp-intern/",
+      "location": ""
+    }
+  },
   "Siemens": {},
   "Philips": {},
   "Schneider Electric": {},
   "Honeywell": {},
   "GE": {},
-  "3M": {
-    "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india": {
-      "title": "Internship - 2027 Undergraduate Process Engineer Intern",
-      "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india",
-      "location": ""
-    }
-  },
+  "3M": {},
   "Micron Technology": {},
   "Western Digital": {},
   "Synopsys": {},
