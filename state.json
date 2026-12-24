@@ -81,6 +81,26 @@
   "Microsoft": {},
   "Amazon": {},
   "Adobe": {
+    "https://careers.adobe.com/us/en/job/R173509/2027-Intern-GTM-AI-Engineer-Intern": {
+      "title": "2027 Intern - GTM AI Engineer Intern",
+      "url": "https://careers.adobe.com/us/en/job/R173509/2027-Intern-GTM-AI-Engineer-Intern",
+      "location": ""
+    },
+    "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173509EXTERNALENUS": {
+      "title": "Apply Now2027 Intern - GTM AI Engineer Intern",
+      "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173509EXTERNALENUS",
+      "location": ""
+    },
+    "https://careers.adobe.com/us/en/job/R173510/2027-Intern-GTM-AI-Product-Management-Intern": {
+      "title": "2027 Intern - GTM AI Product Management Intern",
+      "url": "https://careers.adobe.com/us/en/job/R173510/2027-Intern-GTM-AI-Product-Management-Intern",
+      "location": ""
+    },
+    "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173510EXTERNALENUS": {
+      "title": "Apply Now2027 Intern - GTM AI Product Management Intern",
+      "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173510EXTERNALENUS",
+      "location": ""
+    },
     "https://careers.adobe.com/us/en/job/R171666/2027-Intern-Software-Engineer": {
       "title": "2027 Intern - Software Engineer",
       "url": "https://careers.adobe.com/us/en/job/R171666/2027-Intern-Software-Engineer",
@@ -89,16 +109,6 @@
     "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR171666EXTERNALENUS": {
       "title": "Apply Now2027 Intern - Software Engineer",
       "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR171666EXTERNALENUS",
-      "location": ""
-    },
-    "https://careers.adobe.com/us/en/job/R173616/2027-Intern-Design-Engineer": {
-      "title": "2027 Intern - Design Engineer",
-      "url": "https://careers.adobe.com/us/en/job/R173616/2027-Intern-Design-Engineer",
-      "location": ""
-    },
-    "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173616EXTERNALENUS": {
-      "title": "Apply Now2027 Intern - Design Engineer",
-      "url": "https://careers.adobe.com/us/en/apply?jobSeqNo=ADOBUSR173616EXTERNALENUS",
       "location": ""
     }
   },
@@ -212,11 +222,6 @@
       "title": "Summer 2027: Software Engineering Intern - CybersecurityMountain View, California",
       "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616",
       "location": ""
-    },
-    "https://jobs.intuit.com/job/petah-tikva/backend-engineer-intern-trust-and-safety/27595/104934256032": {
-      "title": "BackEnd Engineer intern - Trust & SafetyPetach Tikva, Israel",
-      "url": "https://jobs.intuit.com/job/petah-tikva/backend-engineer-intern-trust-and-safety/27595/104934256032",
-      "location": ""
     }
   },
   "Palo Alto Networks": {},
@@ -315,13 +320,7 @@
   "CDAC": {},
   "BARC": {},
   "CSIR": {},
-  "SAP": {
-    "https://jobs.sap.com/en/jobs/744000168797789/sap-ixp-analytics-engineering-ixp-intern/": {
-      "title": "SAP iXp- Analytics Engineering iXp Intern",
-      "url": "https://jobs.sap.com/en/jobs/744000168797789/sap-ixp-analytics-engineering-ixp-intern/",
-      "location": ""
-    }
-  },
+  "SAP": {},
   "Siemens": {},
   "Philips": {},
   "Schneider Electric": {},
