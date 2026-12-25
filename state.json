@@ -49,13 +49,7 @@
   "Notion": {},
   "Netflix": {},
   "Cohere": {},
-  "NVIDIA": {
-    "/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058": {
-      "title": "AI Operations Technical Program Management Intern - Summer 2027",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058",
-      "location": "US, CA, Santa Clara"
-    }
-  },
+  "NVIDIA": {},
   "Qualcomm": {},
   "Linear": {},
   "Vercel": {},
@@ -168,6 +162,16 @@
     }
   },
   "ServiceNow": {
+    "https://careers.servicenow.com/jobs/jbr0002611/associate-software-development-engineer-intern/": {
+      "title": "Associate Software Development Engineer Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0002611/associate-software-development-engineer-intern/",
+      "location": ""
+    },
+    "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/": {
+      "title": "Assoc Security Engineering & Automation Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/",
+      "location": ""
+    },
     "https://careers.servicenow.com/jobs/jbr0002613/associate-accessibility-engineer-intern/": {
       "title": "Associate Accessibility Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0002613/associate-accessibility-engineer-intern/",
@@ -176,11 +180,6 @@
     "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/": {
       "title": "AI Security Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/",
-      "location": ""
-    },
-    "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/": {
-      "title": "Assoc Security Engineering & Automation Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/",
       "location": ""
     },
     "https://careers.servicenow.com/jobs/jbr0003594/security-engineer-intern/": {
@@ -201,11 +200,6 @@
     "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/": {
       "title": "Security Software Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/",
-      "location": ""
-    },
-    "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/": {
-      "title": "AI Identity Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/",
       "location": ""
     }
   },
