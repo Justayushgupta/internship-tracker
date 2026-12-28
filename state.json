@@ -49,7 +49,13 @@
   "Notion": {},
   "Netflix": {},
   "Cohere": {},
-  "NVIDIA": {},
+  "NVIDIA": {
+    "/job/Taiwan-Taipei/Enterprise-Software-Test-Development-Engineer--RDSS-Intern-_JR2032342": {
+      "title": "Enterprise Software Test Development Engineer (RDSS Intern)",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/job/Taiwan-Taipei/Enterprise-Software-Test-Development-Engineer--RDSS-Intern-_JR2032342",
+      "location": "Taiwan, Taipei"
+    }
+  },
   "Qualcomm": {},
   "Linear": {},
   "Vercel": {},
@@ -319,13 +325,7 @@
   "CDAC": {},
   "BARC": {},
   "CSIR": {},
-  "SAP": {
-    "https://jobs.sap.com/en/jobs/744000168856969/sap-ixp-intern-sap-ixp-china-application-engineer-intern-cx-commerce-cloud/": {
-      "title": "SAP iXp intern - SAP iXp China - Application Engineer Intern - CX Commerce Cloud",
-      "url": "https://jobs.sap.com/en/jobs/744000168856969/sap-ixp-intern-sap-ixp-china-application-engineer-intern-cx-commerce-cloud/",
-      "location": ""
-    }
-  },
+  "SAP": {},
   "Siemens": {},
   "Philips": {},
   "Schneider Electric": {},
@@ -347,11 +347,6 @@
   "Analog Devices": {},
   "HashiCorp": {},
   "MongoDB": {
-    "8462940": {
-      "title": "2027 - AI and People Transformation Intern, NYC",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
-      "location": "New York City"
-    },
     "8267099": {
       "title": "2027 - Summer Software Engineer Intern, Dublin",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099",
