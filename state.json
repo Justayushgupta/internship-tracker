@@ -188,11 +188,6 @@
     }
   },
   "ServiceNow": {
-    "https://careers.servicenow.com/jobs/jbr0002611/associate-software-development-engineer-intern/": {
-      "title": "Associate Software Development Engineer Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0002611/associate-software-development-engineer-intern/",
-      "location": ""
-    },
     "https://careers.servicenow.com/jobs/jbr0002613/associate-accessibility-engineer-intern/": {
       "title": "Associate Accessibility Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0002613/associate-accessibility-engineer-intern/",
@@ -226,6 +221,11 @@
     "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/": {
       "title": "Security Software Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/",
+      "location": ""
+    },
+    "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/": {
+      "title": "AI Identity Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/",
       "location": ""
     }
   },
