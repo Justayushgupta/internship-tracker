@@ -50,6 +50,21 @@
   "Netflix": {},
   "Cohere": {},
   "NVIDIA": {
+    "/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048": {
+      "title": "Developer Relations Manager Intern, CSP Team – Summer 2027",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048",
+      "location": "US, CA, Santa Clara"
+    },
+    "/job/Taiwan-Taipei/ASIC-Verification-Engineer---Hardware--RDSS-Intern-_JR2032229-1": {
+      "title": "ASIC Design Engineer - Hardware (RDSS Intern)",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/job/Taiwan-Taipei/ASIC-Verification-Engineer---Hardware--RDSS-Intern-_JR2032229-1",
+      "location": "2 Locations"
+    },
+    "/job/Taiwan-Hsinchu/SOC-Design-Team-Methodology-Engineer--RDSS-Intern-_JR2032225": {
+      "title": "SOC Design Team Methodology Engineer (RDSS Intern)",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/job/Taiwan-Hsinchu/SOC-Design-Team-Methodology-Engineer--RDSS-Intern-_JR2032225",
+      "location": "2 Locations"
+    },
     "/job/Taiwan-Taipei/ASIC-Verification-Engineer--RDSS-Intern-_JR2032227": {
       "title": "ASIC Verification Engineer (RDSS Intern)",
       "url": "https://nvidia.wd5.myworkdayjobs.com/job/Taiwan-Taipei/ASIC-Verification-Engineer--RDSS-Intern-_JR2032227",
@@ -178,14 +193,14 @@
       "url": "https://careers.servicenow.com/jobs/jbr0002611/associate-software-development-engineer-intern/",
       "location": ""
     },
-    "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/": {
-      "title": "AI Security Engineer Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/",
-      "location": ""
-    },
     "https://careers.servicenow.com/jobs/jbr0002613/associate-accessibility-engineer-intern/": {
       "title": "Associate Accessibility Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0002613/associate-accessibility-engineer-intern/",
+      "location": ""
+    },
+    "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/": {
+      "title": "AI Security Engineer Intern",
+      "url": "https://careers.servicenow.com/jobs/jbr0001816/ai-security-engineer-intern/",
       "location": ""
     },
     "https://careers.servicenow.com/jobs/jbr0001877/assoc-security-engineering-automation-intern/": {
@@ -211,11 +226,6 @@
     "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/": {
       "title": "Security Software Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/",
-      "location": ""
-    },
-    "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/": {
-      "title": "AI Identity Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/",
       "location": ""
     }
   },
@@ -336,7 +346,13 @@
   "Schneider Electric": {},
   "Honeywell": {},
   "GE": {},
-  "3M": {},
+  "3M": {
+    "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india": {
+      "title": "Internship - 2027 Undergraduate Process Engineer Intern",
+      "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india",
+      "location": ""
+    }
+  },
   "Micron Technology": {},
   "Western Digital": {},
   "Synopsys": {},
