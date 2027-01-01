@@ -39,13 +39,7 @@
       "location": "London, United Kingdom"
     }
   },
-  "Robinhood": {
-    "8417735": {
-      "title": "Software Engineering Intern, iOS (Summer 2027)",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-      "location": "Menlo Park, CA"
-    }
-  },
+  "Robinhood": {},
   "Notion": {},
   "Netflix": {},
   "Cohere": {},
@@ -100,7 +94,7 @@
   "Google": {},
   "Microsoft": {
     "https://jobs.careers.microsoft.com/careers/job/1970393557168499?q=intern&lc=India": {
-      "title": "Research Intern - Azure Research - SystemsUnited States, Washington, RedmondPosted 15 hours ago",
+      "title": "Research Intern - Azure Research - SystemsUnited States, Washington, RedmondPosted a day ago",
       "url": "https://jobs.careers.microsoft.com/careers/job/1970393557168499?q=intern&lc=India",
       "location": ""
     }
@@ -227,11 +221,6 @@
     "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/": {
       "title": "Security Software Engineer Intern",
       "url": "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/",
-      "location": ""
-    },
-    "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/": {
-      "title": "AI Identity Intern",
-      "url": "https://careers.servicenow.com/jobs/jbr0001810/ai-identity-intern/",
       "location": ""
     }
   },
@@ -364,7 +353,13 @@
   "Schneider Electric": {},
   "Honeywell": {},
   "GE": {},
-  "3M": {},
+  "3M": {
+    "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india": {
+      "title": "Internship - 2027 Undergraduate Process Engineer Intern",
+      "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india",
+      "location": ""
+    }
+  },
   "Micron Technology": {},
   "Western Digital": {},
   "Synopsys": {},
