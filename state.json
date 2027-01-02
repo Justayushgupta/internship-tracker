@@ -94,7 +94,7 @@
   "Google": {},
   "Microsoft": {
     "https://jobs.careers.microsoft.com/careers/job/1970393557168499?q=intern&lc=India": {
-      "title": "Research Intern - Azure Research - SystemsUnited States, Washington, RedmondPosted a day ago",
+      "title": "Research Intern - Azure Research - SystemsUnited States, Washington, RedmondPosted 2 days ago",
       "url": "https://jobs.careers.microsoft.com/careers/job/1970393557168499?q=intern&lc=India",
       "location": ""
     }
@@ -358,7 +358,13 @@
   "Schneider Electric": {},
   "Honeywell": {},
   "GE": {},
-  "3M": {},
+  "3M": {
+    "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india": {
+      "title": "Internship - 2027 Undergraduate Process Engineer Intern",
+      "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Process-Engineer-Intern_R01174375?q=intern+india",
+      "location": ""
+    }
+  },
   "Micron Technology": {},
   "Western Digital": {},
   "Synopsys": {},
